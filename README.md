@@ -27,7 +27,6 @@ For users working with documents stored on their own computers. It provides acce
 ## Backend Tools It Uses
 
 - `ask`: Questions about supplied content.
-- `pauhu_translate`: Document text translation.
 
 ## Example
 
